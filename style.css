@@ -1,12 +1,10 @@
 
-/* General Reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body Styling */
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
     background: linear-gradient(135deg, #e0eafc, #cfdef3);
@@ -14,7 +12,6 @@ body {
     color: #333;
 }
 
-/* Main Container */
 .container {
     max-width: 900px;
     margin: auto;
@@ -24,7 +21,6 @@ body {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
 }
 
-/* Header */
 .form-header {
     text-align: center;
     margin-bottom: 35px;
@@ -41,7 +37,6 @@ body {
     font-size: 15px;
 }
 
-/* Container Sections */
 .container {
     border: 1px solid #dce3ef;
     border-radius: 10px;
@@ -56,14 +51,12 @@ legend {
     padding: 0 10px;
 }
 
-/* Form Grid */
 .form-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
 
-/* Form Groups */
 .form-group {
     display: flex;
     flex-direction: column;
@@ -74,7 +67,6 @@ legend {
     grid-column: 1 / -1;
 }
 
-/* Labels */
 .form-group label {
     font-size: 14px;
     font-weight: 600;
@@ -82,7 +74,6 @@ legend {
     color: #444;
 }
 
-/* Inputs, Select and Textarea */
 input,
 select,
 textarea {
@@ -97,7 +88,6 @@ textarea {
     transition: 0.3s ease;
 }
 
-/* Focus Effect */
 input:focus,
 select:focus,
 textarea:focus {
@@ -105,12 +95,10 @@ textarea:focus {
     box-shadow: 0 0 5px rgba(49, 86, 163, 0.25);
 }
 
-/* Textarea */
 textarea {
     resize: vertical;
 }
 
-/* Checkbox Group */
 .checkbox-group {
     display: flex;
     flex-wrap: wrap;
@@ -131,7 +119,6 @@ textarea {
     accent-color: #3156a3;
 }
 
-/* Terms */
 .terms {
     margin: 10px 0 25px;
     font-size: 14px;
@@ -149,7 +136,6 @@ textarea {
     accent-color: #3156a3;
 }
 
-/* Buttons */
 .button-group {
     display: flex;
     justify-content: center;
@@ -187,7 +173,6 @@ button {
     transform: translateY(-2px);
 }
 
-/* Footer */
 footer {
     text-align: center;
     border-top: 1px solid #eee;
@@ -196,7 +181,6 @@ footer {
     font-size: 13px;
 }
 
-/* Responsive Design */
 @media (max-width: 600px) {
 
     body {
