@@ -18,7 +18,7 @@
             <p>Please fill in the details below to complete your registration.</p>
         </header>
 
-        <form action="#" method="post">
+        <form id="studentForm" action="#" method="post">
 
             <container>
                 <legend>Personal Details</legend>
@@ -211,6 +211,16 @@
         </footer>
 
     </div>
+<script>
+    const form = document.getElementById("studentForm");
 
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        alert("🎉 Your registration form has been submitted successfully!");
+
+        form.reset();
+    });
+</script>
 </body>
 </html>
